@@ -47,8 +47,9 @@ const handleRegister=(e)=>{
 };
 return(
     <div className="register">
+        <h1>🛍️ KidzCart  🧸</h1>
         <div className="register-card">
-            <h1>🛍️ Kids Wear Store</h1>
+            
             <h2>Create Account</h2>
             <form onSubmit={handleRegister}>
                 <input

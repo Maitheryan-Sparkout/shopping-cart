@@ -28,9 +28,9 @@ const handleLogin=(e)=>{
 
 return(
     <div className="login">
+        <h1>🛍️ KidzCart     🧸</h1>
     <div className="login-card">
-        <h1>🛍️ Kids Wear Store</h1>
-
+        
         <p>Welcome Back</p>
 
         <form onSubmit={handleLogin}>

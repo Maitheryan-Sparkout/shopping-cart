@@ -4,6 +4,7 @@
         
         "id":1,
         "name":"Boys Styles ",
+        "category":"Boys",
         "description":"Hoddie & Track",
         "price": 699,
         "rating":4.5,
@@ -12,6 +13,7 @@
     {
         "id":2,
         "name":"Boy Casual Wear",
+        "category":"Boys",
         "description":"Soft Cotton",
         "price": 799,
         "rating":4.0,
@@ -20,6 +22,7 @@
     {
         "id":3,
         "name":"Boy Function Wear",
+        "category":"Boys",
         "description":"Soft Cotton",
         "price": 999,
         "rating":4.6,
@@ -28,6 +31,7 @@
     {
         "id":4,
         "name":"Boy Denim Shirt & Trouser",
+        "category":"Boys",
         "description":"Soft Cotton",
         "price": 1190,
         "rating":4.9,
@@ -36,6 +40,7 @@
     {
         "id":5,
         "name":"Boy causal",
+        "category":"Boys",
         "description":"T-shirt & Jeans",
         "price":1099,
         "rating":3.9,
@@ -44,6 +49,7 @@
     {
         "id":6,
         "name":"Kids Shoe",
+        "category":"Shoes",
         "description":"Comfortable Footwear",
         "price": 999,
         "rating":4.8,
@@ -52,6 +58,7 @@
     {
         "id":7,
         "name":"Girl Party Wear",
+        "category":"Girls",
         "description":"cotton-Fabric Wear ",
         "price": 1050,
         "rating":4.1,
@@ -60,6 +67,7 @@
     {
         "id":8,
         "name":"Girl Dress",
+        "category":"Girls",
         "description":"cotton-Fabric Wear ",
         "price": 1050,
         "rating":4.1,
@@ -68,6 +76,7 @@
     {
         "id":9,
         "name":"Barby Bag",
+        "category":"Bags",
         "description":"Weight-less bag",
         "price": 899,
         "rating":4.0,
@@ -76,6 +85,7 @@
     {
         "id":10,
         "name":"girl denim",
+        "category":"Girls",
         "description":"cotton-jean",
         "price": 1599,
         "rating":4.5,
@@ -84,6 +94,7 @@
     {
         "id":11,
         "name":"Girl Function Wear",
+        "category":"Girls",
         "description":"Soft Cotton",
         "price": 999,
         "rating":4.2,
@@ -92,6 +103,7 @@
     {
         "id":12,
         "name":"Girl Casual Wear",
+        "category":"Girls",
         "description":"T-Shirt & Jean",
         "price": 759,
         "rating":3.8,
@@ -100,6 +112,7 @@
     {
         "id":13,
         "name":"Unisex FootWear",
+        "category":"Shoes",
         "description":"Soft Pink",
         "price": 599,
         "rating":4.0,
@@ -108,6 +121,7 @@
     {
         "id":14,
         "name":"Unisex FootWear",
+        "category":"Shoes",
         "description":"Bear Face Slipper",
         "price": 899,
         "rating":4.2,
@@ -116,6 +130,7 @@
     {
         "id":15,
         "name":"FootWear",
+        "category":"Shoes",
         "description":"Soft Multicolour",
         "price": 659,
         "rating":4.5,
@@ -124,6 +139,7 @@
     {
         "id":16,
         "name":"Shoe",
+        "category":"Shoes",
         "description":"White-Baby Footwear",
         "price": 499,
         "rating":4.1,
@@ -132,6 +148,7 @@
     {
         "id":17,
         "name":"Baby Jacket",
+        "category":"Jackets",
         "description":"Soft & water proof",
         "price": 799,
         "rating":4.5,
@@ -140,6 +157,7 @@
     {
         "id":18,
         "name":"Winter Jacket",
+        "category":"Jackets",
         "description":"Soft Multicolour",
         "price": 699,
         "rating":3.9,
@@ -148,6 +166,7 @@
     {
         "id":19,
         "name":"Girl Winter Jacket",
+        "category":"Jackets",
         "description":"Soft & waterproof",
         "price": 899,
         "rating":4.0,
@@ -156,6 +175,7 @@
     {
         "id":20,
         "name":"Winter Jacket",
+        "category":"Jackets",
         "description":"Soft and design",
         "price": 699,
         "rating":4.5,
@@ -164,6 +184,7 @@
     {
         "id":21,
         "name":"kids Bag",
+        "category":"Bags",
         "description":"HOHO Blue ",
         "price": 499,
         "rating":4.5,
@@ -172,6 +193,7 @@
     {
         "id":22,
         "name":"kids Bag",
+        "category":"Bags",
         "description":"Pink and unicon style",
         "price": 499,
         "rating":3.9,
@@ -180,6 +202,7 @@
     {
         "id":23,
         "name":"BackPack",
+        "category":"Bags",
         "description":"sticky full",
         "price":549,
         "rating":4.1,
@@ -188,6 +211,7 @@
     {
         "id":24,
         "name":"kids Bag",
+        "category":"Bags",
         "description":"Soft & Spacious",
         "price": 499,
         "rating":4.2,
@@ -196,6 +220,7 @@
     {
         "id":25,
         "name":"Bag",
+        "category":"Bags",
         "description":"Mewo Cat Bag",
         "price":700,
         "rating":4.3,
@@ -204,6 +229,7 @@
     {
         "id":26,
         "name":"Stripe T-Shirt & track",
+        "category":"Boys",
         "description":"White & Grey",
         "price": 630,
         "rating":4.5,
@@ -212,6 +238,7 @@
     {
         "id":27,
         "name":"Winter Jacket",
+        "category":"Jackets",
         "description":"Soft & Orange color",
         "price": 590,
         "rating":4.9,
@@ -220,6 +247,7 @@
     {
         "id":28,
         "name":"Winter Jacket",
+        "category":"Jackets",
         "description":"Water proof & White",
         "price": 699,
         "rating":4.5,

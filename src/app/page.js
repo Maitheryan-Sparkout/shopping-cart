@@ -1,12 +1,15 @@
 "use client";
-
+import { useState } from "react";
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
 import Navbar from "../components/Navbar";
 import ProductList from "../components/ProductList";
 
-export default function Home() {
+
+export default function Page() {
   const router = useRouter();
+  const [selectedCategory, setSelectedCategory] = useState("All");
+  const[search,setSearch]=useState("");
 
   useEffect(() => {
     const isLoggedIn = localStorage.getItem("isLoggedIn");
@@ -18,8 +21,13 @@ export default function Home() {
 
   return (
     <>
-    <Navbar />
-    <ProductList />
+    <Navbar 
+    selectedCategory={selectedCategory}
+    setSelectedCategory={setSelectedCategory}
+    search={search} setSearch={setSearch} />
+    <ProductList selectedCategory={selectedCategory}
+    search={search} />
+    
     </>
   );
 }
